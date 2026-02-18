@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drag & Drop File Uploader</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1> Drag & Drop File Uploader</h1>
+
+    <!-- DROP AREA -->
+    <div id="dropArea">
+        <p>Drag & Drop files here</p>
+        <span>or</span>
+        <button onclick="fileInput.click()">Browse Files</button>
+        <input type="file" id="fileInput" multiple hidden>
+    </div>
+
+    <!-- PREVIEW -->
+    <div id="preview"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
